@@ -1,4 +1,6 @@
-Linear Regression is a supervised regression algorithm used to find the best-fit line using input features and their corresponding output values.
+# **Linear Regression**
+
+**Linear Regression** is a supervised regression algorithm used to find the best-fit line using input features and their corresponding output values.
 
 ![Linear Regression](image1.png)
 
