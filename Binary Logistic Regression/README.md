@@ -17,7 +17,7 @@ A **sigmoid function** is a mathematical function with a smooth, S-shaped curve 
 **Cost Function (Binary cross-entropy):**
 
 $$
-\Large J(w, b) = -\frac{1}{m} \sum_{i=1}^{m} (y_i \log(\hat{y_i}) - (1 - y_i) \log(1 - \hat{y_i}))
+\Large J(w, b) = -\frac{1}{m} \sum_{i=1}^{m} (y_i \log(\hat{y_i}) + (1 - y_i) \log(1 - \hat{y_i}))
 $$
 
 The **gradient** calculates the slope of the cost function at a given point, indicating the direction of steepest ascent. **Gradient descent** is the optimization algorithm that uses this measurement to iteratively update parameters in the opposite direction, stepping downhill toward the minimum loss.
@@ -28,14 +28,14 @@ The **gradient** calculates the slope of the cost function at a given point, ind
 
 $$
 \Large \frac{\partial J(w,b)}{\partial w_j} = 
--\frac{1}{m} \sum_{i=1}^{m} (y_i - \hat{y_i}) \cdot x^{(i)}_j
+\frac{1}{m} \sum_{i=1}^{m} (y_i - \hat{y_i}) \cdot x^{(i)}_j
 $$
 
 **For bias:**
 
 $$
 \Large \frac{\partial J(w,b)}{\partial b} = 
--\frac{1}{m} \sum_{i=1}^{m} (y_i - \hat{y_i})
+\frac{1}{m} \sum_{i=1}^{m} (y_i - \hat{y_i})
 $$
 
 **Gradient Descent:**
