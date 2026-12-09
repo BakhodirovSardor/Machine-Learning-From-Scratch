@@ -8,13 +8,13 @@ Rather than relying entirely on high-level libraries, this repository explores h
 
 ## What's Inside?
 
-| Category | Algorithms |
+| Category | Algorithms | Status |
 |---|---|
-| Supervised Learning | Linear Regression, Logistic Regression |
-| Classification | K-Nearest Neighbors, Decision Trees |
-| Ensemble Learning | Random Forest, Gradient Boosting |
-| Unsupervised Learning | K-Means, PCA |
-| Neural Networks | Perceptrons, MLPs |
+| Supervised Learning | Linear Regression, Logistic Regression | Finished |
+| Classification | K-Nearest Neighbors, Decision Trees | Ongoing |
+| Ensemble Learning | Random Forest, Gradient Boosting | Ongoing |
+| Unsupervised Learning | K-Means, PCA | Ongoing |
+| Neural Networks | Perceptrons, MLPs | Ongoing |
 
 *More algorithms will be added as the repository grows.*
 
@@ -25,7 +25,7 @@ The goal is not simply to make algorithms work, but to understand why they work.
 Each implementation focuses on:
 
 - **Mathematics:** Understanding the equations behind each algorithm.
-- **From Scratch:** Implementing core functionality instead of relying on black-box abstractions.
+- **From Scratch:** Implementing core functionality instead of relying on built-in libraries.
 - **Optimization:** Exploring loss functions, gradients, and optimization techniques.
 - **Experiments:** Testing implementations on datasets and analyzing their behavior.
 
@@ -36,6 +36,7 @@ Each implementation focuses on:
 - Pandas
 - Matplotlib
 - PyTorch (where needed)
+- others
 
 ## Repository Structure
 
