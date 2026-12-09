@@ -9,7 +9,7 @@ Rather than relying entirely on high-level libraries, this repository explores h
 ## What's Inside?
 
 | Category | Algorithms | Status |
-|---|---|
+|---|---|---|
 | Supervised Learning | Linear Regression, Logistic Regression | Finished |
 | Classification | K-Nearest Neighbors, Decision Trees | Ongoing |
 | Ensemble Learning | Random Forest, Gradient Boosting | Ongoing |
