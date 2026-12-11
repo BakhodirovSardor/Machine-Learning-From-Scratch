@@ -49,14 +49,31 @@ Each implementation focuses on:
 ML-From-Scratch/
 │
 ├── Supervised-Learning/
-│   ├── Linear-Regression/
-│   └── Logistic-Regression/
+│   │
+│   ├── Regression/
+│   │   ├── Linear-Regression/
+│   │   └── Logistic-Regression/
+│   │
+│   ├── Classification/
+│   │   ├── K-Nearest-Neighbors/
+│   │   └── Decision-Trees/
+│   │
+│   └── Ensemble-Learning/
+│       ├── Random-Forest/
+│       └── Gradient-Boosting/
 │
 ├── Unsupervised-Learning/
-│   └── K-Means/
+│   │
+│   ├── Clustering/
+│   │   └── K-Means/
+│   │
+│   └── Dimensionality-Reduction/
+│       └── PCA/
 │
 ├── Neural-Networks/
-│   └── MLP/
+│   │
+│   ├── Perceptron/
+│   └── Multilayer-Perceptron/
 │
 └── README.md
 ```
