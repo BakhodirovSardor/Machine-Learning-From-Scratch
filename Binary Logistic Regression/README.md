@@ -43,11 +43,11 @@ $$
 **For weights:**
 
 $$
-\Large w = w - \alpha \frac{\partial J}{\partial b}
+\Large w = w - \alpha \frac{\partial J}{\partial w}
 $$
 
 **For bias:**
 
 $$
-\Large b = b - \alpha \frac{\partial J}{\partial w}
+\Large b = b - \alpha \frac{\partial J}{\partial b}
 $$
