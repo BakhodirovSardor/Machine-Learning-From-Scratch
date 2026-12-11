@@ -8,13 +8,18 @@ Rather than relying entirely on high-level libraries, this repository explores h
 
 ## What's Inside?
 
-| Category | Algorithms | Status |
+| Category | Algorithm | Status |
 |---|---|---|
-| Supervised Learning | Linear Regression, Logistic Regression | Finished |
-| Classification | K-Nearest Neighbors, Decision Trees | Ongoing |
-| Ensemble Learning | Random Forest, Gradient Boosting | Ongoing |
-| Unsupervised Learning | K-Means, PCA | Ongoing |
-| Neural Networks | Perceptrons, MLPs | Ongoing |
+| Regression | Linear Regression | Finished |
+| Regression | Logistic Regression | Finished |
+| Classification | K-Nearest Neighbors (KNN) | Finished |
+| Classification | Decision Trees | Ongoing |
+| Ensemble Learning | Random Forest | Ongoing |
+| Ensemble Learning | Gradient Boosting | Ongoing |
+| Clustering | K-Means | Ongoing |
+| Dimensionality Reduction | Principal Component Analysis (PCA) | Ongoing |
+| Neural Networks | Perceptron | Ongoing |
+| Neural Networks | Multilayer Perceptron (MLP) | Ongoing |
 
 *More algorithms will be added as the repository grows.*
 
