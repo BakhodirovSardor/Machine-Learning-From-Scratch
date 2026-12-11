@@ -21,9 +21,10 @@ $$
 $$ \Large w_i = \frac{1}{d_i + \epsilon} $$
 
 **Where:**
-- \(w_i\) – neighbor's weight.
-- \(d_i\) – distance to the neighbor.
-- \(\epsilon\) – small value to avoid division by zero.
+- $w_i$ – neighbor's weight.
+- $d_i$ – distance to the neighbor.
+- $\epsilon$ – small value to avoid division by zero.
+
 **Prediction:**
 1. Find the K nearest neighbors.
 2. Calculate each neighbor's weight.
