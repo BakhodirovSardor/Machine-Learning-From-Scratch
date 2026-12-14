@@ -13,10 +13,10 @@ Rather than relying entirely on high-level libraries, this repository explores h
 | Regression | Linear Regression | Finished |
 | Regression | Logistic Regression | Finished |
 | Classification | K-Nearest Neighbors (KNN) | Finished |
+| Clustering | K-Means | Finished |
 | Classification | Decision Trees | Ongoing |
 | Ensemble Learning | Random Forest | Ongoing |
 | Ensemble Learning | Gradient Boosting | Ongoing |
-| Clustering | K-Means | Ongoing |
 | Dimensionality Reduction | Principal Component Analysis (PCA) | Ongoing |
 | Neural Networks | Perceptron | Ongoing |
 | Neural Networks | Multilayer Perceptron (MLP) | Ongoing |
